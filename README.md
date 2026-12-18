@@ -29,8 +29,11 @@ Keyboard: arrows/WASD move, SPACE stop, G gesture, K keyboard, R next room, L ne
 - Within 40 cm: red AUTO-BRAKE, chair will not move closer (it can still move away).
 - Gesture smoothing: a steady majority of 5 frames is needed to move; STOP is instant.
 
-## Output
-Each session saves `logs/session_*_events.csv` and `logs/session_*_summary.txt`
+ ## System Flow
+ ![System flow](digram.jpeg,flowchart.1.jpeg,flowchart.jpeg,output.jpeg)
+
+ ## Output
+ Each session saves `logs/session_*_events.csv` and `logs/session_*_summary.txt`
 (warnings, auto-brakes, closest approach, distance moved).
 
 ## Settings
