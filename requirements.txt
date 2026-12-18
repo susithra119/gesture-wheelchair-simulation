@@ -1,0 +1,5 @@
+# Use Python 3.9 - 3.11 (MediaPipe 0.10.14 has no wheel for 3.13)
+# mediapipe installs OpenCV (cv2) by itself, so do not install opencv-python separately.
+mediapipe==0.10.14
+pygame>=2.5
+gTTS>=2.5

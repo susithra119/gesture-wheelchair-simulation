@@ -1,0 +1,13 @@
+{
+  "language": "ta",
+  "mode": "gesture",
+  "layout": "Home",
+  "move_speed": 3,
+  "warn_distance": 90,
+  "brake_distance": 40,
+  "smoothing_frames": 5,
+  "camera_index": 0,
+  "left_zone": 0.35,
+  "right_zone": 0.65,
+  "forward_zone": 0.45
+}
