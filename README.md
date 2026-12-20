@@ -65,3 +65,8 @@ python test_core.py
 
 - Simulation only: distances are simulated "cm" values, not real sensor readings.
 - Hindi/Telugu/Kannada phrases should be checked by a native speaker.
+
+## Team 
+ - Susithra
+ - Subhiksha
+ - Varshni
